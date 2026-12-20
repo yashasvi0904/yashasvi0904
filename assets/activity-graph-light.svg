@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
 <title id="t">Contribution activity for yashasvi0904</title>
-<desc id="d">Weekly contributions over the last 12 months: 177 in total.</desc>
+<desc id="d">Weekly contributions over the last 12 months: 66 in total.</desc>
 <defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0969da" stop-opacity="0.28"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></linearGradient></defs>
 <rect x="0.5" y="0.5" width="899" height="319" rx="10" fill="#ffffff" stroke="#d0d7de"/>
 <text x="28" y="40" font-size="18" font-weight="600" fill="#1f2328">Contribution activity</text>
 <text x="28" y="62" font-size="13" fill="#59636e">Weekly contributions · last 12 months</text>
-<text x="872" y="42" font-size="26" font-weight="600" text-anchor="end" fill="#1f2328">177</text>
+<text x="872" y="42" font-size="26" font-weight="600" text-anchor="end" fill="#1f2328">66</text>
 <text x="872" y="62" font-size="13" text-anchor="end" fill="#59636e">contributions</text>
 <line x1="56" y1="276.0" x2="872" y2="276.0" stroke="#d0d7de" stroke-width="1"/>
 <text x="46" y="280.0" font-size="11" text-anchor="end" fill="#59636e">0</text>
 <line x1="56" y1="230.0" x2="872" y2="230.0" stroke="#eaeef2" stroke-width="1"/>
-<text x="46" y="234.0" font-size="11" text-anchor="end" fill="#59636e">10</text>
+<text x="46" y="234.0" font-size="11" text-anchor="end" fill="#59636e">5</text>
 <line x1="56" y1="184.0" x2="872" y2="184.0" stroke="#eaeef2" stroke-width="1"/>
-<text x="46" y="188.0" font-size="11" text-anchor="end" fill="#59636e">20</text>
+<text x="46" y="188.0" font-size="11" text-anchor="end" fill="#59636e">10</text>
 <line x1="56" y1="138.0" x2="872" y2="138.0" stroke="#eaeef2" stroke-width="1"/>
-<text x="46" y="142.0" font-size="11" text-anchor="end" fill="#59636e">30</text>
+<text x="46" y="142.0" font-size="11" text-anchor="end" fill="#59636e">15</text>
 <line x1="56" y1="92.0" x2="872" y2="92.0" stroke="#eaeef2" stroke-width="1"/>
-<text x="46" y="96.0" font-size="11" text-anchor="end" fill="#59636e">40</text>
+<text x="46" y="96.0" font-size="11" text-anchor="end" fill="#59636e">20</text>
 <text x="87.4" y="296" font-size="11" text-anchor="middle" fill="#59636e">Jan</text>
 <text x="150.2" y="296" font-size="11" text-anchor="middle" fill="#59636e">Feb</text>
 <text x="228.6" y="296" font-size="11" text-anchor="middle" fill="#59636e">Mar</text>
@@ -29,10 +29,10 @@
 <text x="699.4" y="296" font-size="11" text-anchor="middle" fill="#59636e">Oct</text>
 <text x="762.2" y="296" font-size="11" text-anchor="middle" fill="#59636e">Nov</text>
 <text x="840.6" y="296" font-size="11" text-anchor="middle" fill="#59636e">Dec</text>
-<path d="M56.0,276.0 L71.7,276.0 L87.4,276.0 L103.1,276.0 L118.8,276.0 L134.5,276.0 L150.2,276.0 L165.8,276.0 L181.5,276.0 L197.2,276.0 L212.9,276.0 L228.6,276.0 L244.3,276.0 L260.0,276.0 L275.7,271.4 L291.4,276.0 L307.1,276.0 L322.8,253.0 L338.5,276.0 L354.2,276.0 L369.8,276.0 L385.5,276.0 L401.2,276.0 L416.9,262.2 L432.6,266.8 L448.3,271.4 L464.0,276.0 L479.7,276.0 L495.4,133.4 L511.1,257.6 L526.8,276.0 L542.5,276.0 L558.2,276.0 L573.8,276.0 L589.5,165.6 L605.2,234.6 L620.9,266.8 L636.6,276.0 L652.3,271.4 L668.0,271.4 L683.7,243.8 L699.4,211.6 L715.1,257.6 L730.8,276.0 L746.5,184.0 L762.2,202.4 L777.8,225.4 L793.5,276.0 L809.2,276.0 L824.9,239.2 L840.6,239.2 L856.3,276.0 L872.0,253.0 L872.0,276.0 L56.0,276.0 Z" fill="url(#fill)"/>
-<path d="M56.0,276.0 L71.7,276.0 L87.4,276.0 L103.1,276.0 L118.8,276.0 L134.5,276.0 L150.2,276.0 L165.8,276.0 L181.5,276.0 L197.2,276.0 L212.9,276.0 L228.6,276.0 L244.3,276.0 L260.0,276.0 L275.7,271.4 L291.4,276.0 L307.1,276.0 L322.8,253.0 L338.5,276.0 L354.2,276.0 L369.8,276.0 L385.5,276.0 L401.2,276.0 L416.9,262.2 L432.6,266.8 L448.3,271.4 L464.0,276.0 L479.7,276.0 L495.4,133.4 L511.1,257.6 L526.8,276.0 L542.5,276.0 L558.2,276.0 L573.8,276.0 L589.5,165.6 L605.2,234.6 L620.9,266.8 L636.6,276.0 L652.3,271.4 L668.0,271.4 L683.7,243.8 L699.4,211.6 L715.1,257.6 L730.8,276.0 L746.5,184.0 L762.2,202.4 L777.8,225.4 L793.5,276.0 L809.2,276.0 L824.9,239.2 L840.6,239.2 L856.3,276.0 L872.0,253.0" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="495.4" cy="133.4" r="5" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<text x="495.4" y="121.4" font-size="12" font-weight="600" text-anchor="middle" fill="#1f2328">Best week: 31</text>
-<circle cx="872.0" cy="253.0" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<path d="M56.0,276.0 L71.7,276.0 L87.4,276.0 L103.1,276.0 L118.8,276.0 L134.5,276.0 L150.2,276.0 L165.8,276.0 L181.5,276.0 L197.2,276.0 L212.9,276.0 L228.6,276.0 L244.3,276.0 L260.0,276.0 L275.7,266.8 L291.4,276.0 L307.1,276.0 L322.8,230.0 L338.5,276.0 L354.2,276.0 L369.8,276.0 L385.5,276.0 L401.2,276.0 L416.9,248.4 L432.6,257.6 L448.3,266.8 L464.0,276.0 L479.7,276.0 L495.4,184.0 L511.1,276.0 L526.8,276.0 L542.5,276.0 L558.2,276.0 L573.8,276.0 L589.5,276.0 L605.2,276.0 L620.9,276.0 L636.6,276.0 L652.3,276.0 L668.0,276.0 L683.7,276.0 L699.4,276.0 L715.1,276.0 L730.8,266.8 L746.5,147.2 L762.2,266.8 L777.8,174.8 L793.5,276.0 L809.2,276.0 L824.9,276.0 L840.6,202.4 L856.3,276.0 L872.0,193.2 L872.0,276.0 L56.0,276.0 Z" fill="url(#fill)"/>
+<path d="M56.0,276.0 L71.7,276.0 L87.4,276.0 L103.1,276.0 L118.8,276.0 L134.5,276.0 L150.2,276.0 L165.8,276.0 L181.5,276.0 L197.2,276.0 L212.9,276.0 L228.6,276.0 L244.3,276.0 L260.0,276.0 L275.7,266.8 L291.4,276.0 L307.1,276.0 L322.8,230.0 L338.5,276.0 L354.2,276.0 L369.8,276.0 L385.5,276.0 L401.2,276.0 L416.9,248.4 L432.6,257.6 L448.3,266.8 L464.0,276.0 L479.7,276.0 L495.4,184.0 L511.1,276.0 L526.8,276.0 L542.5,276.0 L558.2,276.0 L573.8,276.0 L589.5,276.0 L605.2,276.0 L620.9,276.0 L636.6,276.0 L652.3,276.0 L668.0,276.0 L683.7,276.0 L699.4,276.0 L715.1,276.0 L730.8,266.8 L746.5,147.2 L762.2,266.8 L777.8,174.8 L793.5,276.0 L809.2,276.0 L824.9,276.0 L840.6,202.4 L856.3,276.0 L872.0,193.2" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="746.5" cy="147.2" r="5" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<text x="746.5" y="135.2" font-size="12" font-weight="600" text-anchor="middle" fill="#1f2328">Best week: 14</text>
+<circle cx="872.0" cy="193.2" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
 <text x="872" y="310" font-size="10" text-anchor="end" fill="#59636e">Updated 20 Dec 2026</text>
 </svg>
